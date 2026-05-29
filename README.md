@@ -1,6 +1,6 @@
 # Diablo II — Item Level Calculator
 
-**Live Tool:** https://ji33my.github.io/Diablo-II-Calculators/
+**Live Tool:** https://ji33my.github.io/Diablo-II-Calculators/d2-ilvl-calculator.html
 
 A single-file browser tool for Diablo II: Resurrected that helps with item-level-related decisions while farming.
 
